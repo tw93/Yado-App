@@ -2,7 +2,7 @@
 
 English · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md)
 
-Official guides and feedback for **Yado**, a native Mac app for managing an iPhone from the Mac: clear duplicate photos, large videos and unused apps, arrange the Home Screen, move files and keep backups on your own Mac.
+Official guides and feedback for **Yado**, a native Mac app where your Mac helps manage your iPhone and your iPhone helps manage your Mac: organize photos, clear duplicates, large videos and unused apps, arrange the Home Screen, move files, keep local backups, check cable wattage and E-Marker rating, hold back iOS updates, and use Lock When You Walk Away, Unlock with iPhone and Presentation Remote.
 
 Yado is a paid app, and each purchase funds its development and updates. This repository is for guides, questions and feedback. It doesn't contain the app's source code.
 
@@ -12,13 +12,13 @@ Yado is a paid app, and each purchase funds its development and updates. This re
 | --- | --- | --- |
 | macOS 14 or later, Apple silicon or Intel, and an iPhone | [yado.house](https://yado.house/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [Help](https://yado.house/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
 
-Yado is created and maintained by [Tw93](https://github.com/tw93), and works over a cable or, once paired, over the same Wi-Fi. No jailbreak, Apple ID sign-in or app on the phone is needed.
+Yado is created and maintained by [Tw93](https://github.com/tw93), and works over a cable or, once paired, over the same Wi-Fi. No jailbreak or Apple Account sign-in is needed. Core Mac features work without any app on the iPhone, while the free companion [**Yado for iPhone**](https://apps.apple.com/app/id6835864021) enables Lock When You Walk Away, Unlock with iPhone, Presentation Remote and in-library photo cleanup.
 
 ![Yado overview on the Mac](https://yado.house/img/shots/overview-en.webp)
 
 | Tab | What you can do |
 | --- | --- |
-| Overview | See battery health, the watts it is charging at, what fills the storage and whether the cable is fast enough, and take screenshots framed in the phone |
+| Overview | Check battery health and Hardware Check, live charging watts, storage breakdown, cable link speed and E-Marker wattage (60W/100W/240W plus hub speed), Hold Back Updates, Lock When You Walk Away and Unlock with iPhone, and take framed screenshots or record the screen |
 | Clean | Review duplicates, large videos, blurry photos and clutter such as receipts and parking spots in one place, each confirmed before anything leaves the phone |
 | Photos | Browse by album or by place, export originals to the Mac, and keep the best of each group of similar photos |
 | Apps | Find apps unopened for weeks, gone from the App Store or not updated in a year, uninstall them, and sort the Home Screen into folders |
@@ -33,6 +33,8 @@ Yado is created and maintained by [Tw93](https://github.com/tw93), and works ove
 
 [Articles](https://yado.house/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [Release notes](https://yado.house/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 
+**Free browser tools**: [yado.house/tools](https://yado.house/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) (HEIC to JPG, MOV to MP4, photo metadata and EXIF location removal, VCF to CSV, iCloud storage calculator).
+
 ### Selected guides
 
 - [iPhone manager for Mac](https://yado.house/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): what Finder, Photos and Image Capture do, and when another app helps.
@@ -41,6 +43,9 @@ Yado is created and maintained by [Tw93](https://github.com/tw93), and works ove
 - [View an iPhone backup on Mac](https://yado.house/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): read and export messages and contacts.
 - [Move iPhone photos to an external drive](https://yado.house/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): without filling the Mac.
 - [Organize the iPhone Home Screen](https://yado.house/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): sort by name, into folders, or most used first.
+- [How to Lock Your Mac Automatically When You Walk Away with Your iPhone](https://yado.house/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): cable-paired Bluetooth LE lock with video-call and keep-awake awareness.
+- [How to check if a USB-C cable is 60W, 100W or 240W on Mac](https://yado.house/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): read E-Marker wattage and see why a USB hub slows iPhone transfers.
+- [How to convert iPhone MOV videos to MP4 on a Mac without losing quality](https://yado.house/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): lossless remuxing or H.264 transcoding locally on Mac.
 
 ## Feedback
 

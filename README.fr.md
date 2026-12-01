@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md) · Français · [Español](README.es.md) · [Italiano](README.it.md)
 
-Guides officiels et retours pour **Yado**, une app Mac native pour gérer un iPhone depuis le Mac : supprimez les photos en double, les vidéos volumineuses et les apps inutilisées, rangez l’écran d’accueil, transférez des fichiers et gardez les sauvegardes sur votre propre Mac.
+Guides officiels et retours pour **Yado**, une app Mac native où votre Mac aide à gérer votre iPhone et votre iPhone aide à gérer votre Mac : organisez vos photos, supprimez les doublons, les vidéos volumineuses et les apps inutilisées, rangez l’écran d’accueil, transférez des fichiers, gardez des sauvegardes locales, vérifiez la puissance et la puce E-Marker d’un câble, différez les mises à jour iOS, et profitez de Verrouiller en vous éloignant, Déverrouiller avec l’iPhone et Télécommande.
 
 Yado est une app payante, et chaque achat finance son développement et ses mises à jour. Ce dépôt sert aux guides, aux questions et aux retours. Il ne contient pas le code source de l’app.
 
@@ -12,13 +12,13 @@ Yado est une app payante, et chaque achat finance son développement et ses mise
 | --- | --- | --- |
 | macOS 14 ou ultérieur, puce Apple ou Intel, et un iPhone | [yado.house](https://yado.house/fr/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [Aide](https://yado.house/fr/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
 
-Yado est créé et maintenu par [Tw93](https://github.com/tw93), et fonctionne par câble ou, une fois l’iPhone associé, via le même Wi-Fi. Aucun jailbreak, aucune connexion à un identifiant Apple et aucune app sur le téléphone ne sont nécessaires.
+Yado est créé et maintenu par [Tw93](https://github.com/tw93), et fonctionne par câble ou, une fois l’iPhone associé, via le même Wi-Fi. Aucun jailbreak ni connexion à un compte Apple n’est nécessaire. Les fonctions principales sur Mac fonctionnent sans aucune app sur l’iPhone, tandis que l’app compagnon gratuite [**Yado for iPhone**](https://apps.apple.com/app/id6835864021) active Verrouiller en vous éloignant, Déverrouiller avec l’iPhone, Télécommande et le nettoyage directement dans la photothèque.
 
 ![Vue d’ensemble de Yado sur le Mac](https://yado.house/img/shots/overview-en.webp)
 
 | Onglet | Ce que vous pouvez faire |
 | --- | --- |
-| Vue d’ensemble | Voir l’état de la batterie, la puissance en watts de la charge en cours, ce qui remplit le stockage et si le câble est assez rapide, et obtenir des captures d’écran encadrées dans l’iPhone |
+| Vue d’ensemble | Voir l’état de la batterie et le Diagnostic matériel, la puissance de charge en watts, la répartition du stockage, la vitesse du câble et la puissance E-Marker (60W/100W/240W et débit du hub), Différer les mises à jour, Verrouiller en vous éloignant et Déverrouiller avec l’iPhone, ainsi que des captures d’écran encadrées et l’enregistrement de l’écran |
 | Nettoyer | Passer en revue au même endroit les doublons, les vidéos volumineuses, les photos floues et les éléments Divers comme les reçus et les places de parking, chacun confirmé avant que quoi que ce soit ne quitte l’iPhone |
 | Photos | Parcourir par album ou par lieux, exporter les originaux vers le Mac et garder la meilleure photo de chaque groupe de photos similaires |
 | Apps | Trouver les apps non ouvertes depuis des semaines, retirées de l’App Store ou sans mise à jour depuis un an, les désinstaller, et ranger l’écran d’accueil en dossiers |
@@ -33,6 +33,8 @@ Yado est créé et maintenu par [Tw93](https://github.com/tw93), et fonctionne p
 
 [Blog](https://yado.house/fr/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [Versions](https://yado.house/fr/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 
+**Outils gratuits dans le navigateur** : [yado.house/fr/tools](https://yado.house/fr/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) (HEIC en JPG, MOV en MP4, métadonnées photo et suppression de localisation EXIF, VCF en CSV, calculateur de stockage iCloud).
+
 ### Guides choisis
 
 - [Gérer un iPhone sur Mac : outils et alternatives à iTunes](https://yado.house/fr/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) : ce que font le Finder, Photos et Transfert d’images, et quand une autre app aide.
@@ -41,6 +43,9 @@ Yado est créé et maintenu par [Tw93](https://github.com/tw93), et fonctionne p
 - [Sauvegarde iPhone sur Mac : voir et extraire les messages](https://yado.house/fr/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) : lire et exporter les messages et les contacts.
 - [Photos iPhone : transfert sur disque externe avec un Mac](https://yado.house/fr/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) : sans remplir le Mac.
 - [Organiser l’écran d’accueil de l’iPhone : tri, dossiers et apps les plus utilisées](https://yado.house/fr/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) : par nom, en dossiers ou les plus utilisées d’abord.
+- [Comment verrouiller automatiquement votre Mac en vous éloignant avec votre iPhone](https://yado.house/fr/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) : verrouillage Bluetooth LE associé par câble, respectueux des appels vidéo et des apps qui maintiennent l’écran actif.
+- [Comment vérifier sur Mac si un câble USB-C est en 60W, 100W ou 240W](https://yado.house/fr/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) : lire la puissance E-Marker et comprendre pourquoi un hub USB ralentit les transferts iPhone.
+- [Comment convertir les vidéos MOV d’iPhone en MP4 sur Mac sans perte de qualité](https://yado.house/fr/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) : remuxage sans perte ou transcodage H.264 en local sur Mac.
 
 ## Retours
 

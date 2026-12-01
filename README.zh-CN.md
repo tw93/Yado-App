@@ -2,7 +2,7 @@
 
 [English](README.md) · 简体中文 · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md)
 
-**Yado** 的官方指南和反馈仓库，Yado 是在 Mac 上管理 iPhone 的原生 App，重复照片、大视频和不用的 App 一次清掉，整理主屏幕，传文件，备份留在自己的 Mac 上。
+**Yado** 的官方指南和反馈仓库。Yado 是一款原生 Mac App，既能用 Mac 管好 iPhone，也能让 iPhone 反过来配合 Mac：整理照片、清理重复照片、大视频和不用的 App，整理主屏幕，传文件，在本地留备份，检测数据线功率与 E-Marker 规格、暂缓系统更新，还支持离开时锁定 Mac、用 iPhone 解锁和演示遥控。
 
 Yado 是付费 App，每一份购买都用在后续的开发和更新上，这个仓库放使用指南、问题和反馈，不包含 App 的源代码。
 
@@ -12,13 +12,13 @@ Yado 是付费 App，每一份购买都用在后续的开发和更新上，这�
 | --- | --- | --- |
 | macOS 14 或更新版本，Apple 芯片和 Intel 都可以，手机需要 iPhone | [yado.house](https://yado.house/zh/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [帮助](https://yado.house/zh/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
 
-Yado 由 [Tw93](https://github.com/tw93) 开发和维护，用数据线连，配对过之后在同一个 Wi-Fi 下也能连，不用越狱、不用登录 Apple ID，也不用在手机上装 App。
+Yado 由 [Tw93](https://github.com/tw93) 开发和维护，用数据线连，配对过之后在同一个 Wi-Fi 下也能连，不用越狱，也不用登录 Apple 账户。Mac 端核心功能无需在手机上装 App；搭配免费的 [**Yado for iPhone**](https://apps.apple.com/app/id6835864021) 伴侣 App，还能开启离开时锁定 Mac、用 iPhone 解锁、演示遥控，以及图库内照片清理。
 
 ![Yado 在 Mac 上的概览页](https://yado.house/img/shots/overview-zh.webp)
 
 | 页面 | 能做什么 |
 | --- | --- |
-| 概览 | 电池健康、现在充电多少瓦、空间被什么占了、数据线够不够快，截屏还能自动套上手机外框 |
+| 概览 | 电池健康与硬件检测、实时充电瓦数、空间占用分布、数据线速率与 E-Marker 功率（60W/100W/240W 及扩展坞速率）、暂缓系统更新、离开时锁定 Mac 与用 iPhone 解锁，以及带手机外框的截取屏幕与录制屏幕 |
 | 清理 | 重复照片、大视频、拍糊的照片和收据、停车位这类杂图放在一起看，每一项确认后才从手机上删 |
 | 照片 | 按相簿或去过的地方浏览，原图导出到 Mac，相似照片每组留最好的一张 |
 | App | 找出几周没打开、商店已下架、一年没更新的 App，勾上就能卸载，主屏幕按分类收进文件夹 |
@@ -33,6 +33,8 @@ Yado 由 [Tw93](https://github.com/tw93) 开发和维护，用数据线连，配
 
 [博客文章](https://yado.house/zh/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [更新日志](https://yado.house/zh/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 
+**免费浏览器小工具**：[yado.house/zh/tools](https://yado.house/zh/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)（HEIC 转 JPG、MOV 转 MP4、照片元数据与 EXIF 定位清除、VCF 转 CSV、iCloud 空间计算器）。
+
 ### 推荐阅读
 
 - [在 Mac 上管理 iPhone，系统工具和爱思助手怎么选](https://yado.house/zh/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
@@ -41,6 +43,9 @@ Yado 由 [Tw93](https://github.com/tw93) 开发和维护，用数据线连，配
 - [在 Mac 上查看 iPhone 备份内容，导出短信和联系人](https://yado.house/zh/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 - [iPhone 照片存到移动硬盘，不占 Mac 空间怎么做](https://yado.house/zh/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 - [iPhone 主屏幕怎么整理：按名称排、分文件夹、常用放第一页](https://yado.house/zh/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
+- [带着 iPhone 离开时自动锁定 Mac](https://yado.house/zh/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
+- [在 Mac 上检测 USB-C 数据线是不是真 100W/240W，以及为什么扩展坞会拖慢 iPhone](https://yado.house/zh/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
+- [在 Mac 上把 iPhone 的 MOV 视频转成 MP4，无损换壳和转码怎么选](https://yado.house/zh/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 
 ## 反馈
 

@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · Español · [Italiano](README.it.md)
 
-Guías oficiales y comentarios sobre **Yado**, una app nativa de Mac para gestionar un iPhone desde el Mac: quita fotos duplicadas, vídeos grandes y apps sin usar, ordena la pantalla de inicio, mueve archivos y guarda las copias de seguridad en tu propio Mac.
+Guías oficiales y comentarios sobre **Yado**, una app nativa de Mac con la que tu Mac ayuda a gestionar tu iPhone y tu iPhone ayuda a gestionar tu Mac: organiza fotos, quita duplicados, vídeos grandes y apps sin usar, ordena la pantalla de inicio, mueve archivos, guarda copias de seguridad locales, comprueba los vatios y el chip E-Marker del cable, aplaza las actualizaciones de iOS y usa Bloquear al alejarte, Desbloquear con el iPhone y Control remoto.
 
 Yado es una app de pago, y cada compra financia su desarrollo y sus actualizaciones. Este repositorio es para guías, preguntas y comentarios. No contiene el código fuente de la app.
 
@@ -12,13 +12,13 @@ Yado es una app de pago, y cada compra financia su desarrollo y sus actualizacio
 | --- | --- | --- |
 | macOS 14 o posterior, chip de Apple o Intel, y un iPhone | [yado.house](https://yado.house/es/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [Ayuda](https://yado.house/es/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
 
-Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o, una vez emparejado, por la misma red Wi-Fi. No hace falta jailbreak, ni iniciar sesión con un Apple ID, ni instalar una app en el teléfono.
+Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o, una vez emparejado, por la misma red Wi-Fi. No hace falta jailbreak ni iniciar sesión con una cuenta de Apple. Las funciones principales en Mac funcionan sin ninguna app en el iPhone, mientras que la app complementaria gratuita [**Yado for iPhone**](https://apps.apple.com/app/id6835864021) activa Bloquear al alejarte, Desbloquear con el iPhone, Control remoto y la limpieza directa en la fototeca.
 
 ![Resumen de Yado en el Mac](https://yado.house/img/shots/overview-en.webp)
 
 | Pestaña | Qué puedes hacer |
 | --- | --- |
-| Resumen | Ver la salud de la batería, con cuántos vatios está cargando, qué llena el espacio y si el cable es lo bastante rápido, y hacer capturas con el marco del iPhone |
+| Resumen | Ver la salud de la batería y Comprobar hardware, los vatios de carga en tiempo real, el desglose del almacenamiento, la velocidad del cable y la potencia E-Marker (60W/100W/240W y velocidad del hub), Aplazar actualizaciones, Bloquear al alejarte y Desbloquear con el iPhone, y hacer capturas con marco o grabar la pantalla |
 | Limpiar | Revisar en un solo sitio duplicados, vídeos grandes, fotos borrosas y Varios, como recibos y aparcamientos, y cada uno se confirma antes de que algo salga del iPhone |
 | Fotos | Explorar por álbum o por lugares, exportar los originales al Mac y quedarte con la mejor de cada grupo de fotos parecidas |
 | Apps | Encontrar apps sin abrir desde hace semanas, retiradas del App Store o sin actualizar en un año, eliminarlas y ordenar la pantalla de inicio en carpetas |
@@ -33,6 +33,8 @@ Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o,
 
 [Blog](https://yado.house/es/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [Versiones](https://yado.house/es/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 
+**Herramientas gratuitas en el navegador**: [yado.house/es/tools](https://yado.house/es/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) (HEIC a JPG, MOV a MP4, metadatos de foto y eliminación de ubicación EXIF, VCF a CSV, calculadora de almacenamiento de iCloud).
+
 ### Guías seleccionadas
 
 - [Gestores de iPhone para Mac y alternativas a iTunes](https://yado.house/es/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): qué hacen el Finder, Fotos y Captura de Imagen, y cuándo ayuda otra app.
@@ -41,6 +43,9 @@ Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o,
 - [Copia del iPhone en el Mac: cómo verla y extraer mensajes](https://yado.house/es/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): leer y exportar mensajes y contactos.
 - [Fotos del iPhone a un disco duro externo desde el Mac](https://yado.house/es/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): sin llenar el Mac.
 - [Cómo organizar la pantalla de inicio del iPhone: orden, carpetas y apps más usadas](https://yado.house/es/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): por nombre, en carpetas o las más usadas primero.
+- [Cómo bloquear tu Mac automáticamente cuando te alejas con el iPhone](https://yado.house/es/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): bloqueo por Bluetooth LE enlazado por cable, respetando videollamadas y apps que mantienen el Mac despierto.
+- [Cómo comprobar en Mac si un cable USB-C es de 60W, 100W o 240W](https://yado.house/es/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): leer la potencia E-Marker y ver por qué un hub USB frena las transferencias del iPhone.
+- [Cómo convertir vídeos MOV del iPhone a MP4 en Mac sin perder calidad](https://yado.house/es/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): remux sin pérdida o transcodificación H.264 en local en el Mac.
 
 ## Comentarios
 
