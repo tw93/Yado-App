@@ -12,24 +12,24 @@ Yado es una app de pago, y cada compra financia su desarrollo y sus actualizacio
 | --- | --- | --- |
 | macOS 14 o posterior, chip de Apple o Intel, y un iPhone | [yado.house](https://yado.house/es/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [Ayuda](https://yado.house/es/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
 
-Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o, una vez emparejado, por la misma red Wi-Fi. No hace falta jailbreak ni iniciar sesión con una cuenta de Apple. Las funciones principales en Mac funcionan sin ninguna app en el iPhone, mientras que la app complementaria gratuita [**Yado for iPhone**](https://apps.apple.com/app/id6835864021) activa Bloquear al alejarte, Desbloquear con el iPhone, Control remoto y la limpieza directa en la fototeca.
+Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o, una vez emparejado, por la misma red Wi-Fi. No hace falta jailbreak ni iniciar sesión con una cuenta de Apple. Las funciones principales en Mac funcionan sin ninguna app en el iPhone, mientras que la app complementaria gratuita [**Yado: iPhone Companion for Mac**](https://apps.apple.com/app/id6835864021) activa Bloquear al alejarte, Desbloquear con iPhone, Mando de presentación (con controles del Centro de control de iOS y atajos de Siri/Spotlight), Enviar al iPhone y la limpieza en la fototeca.
 
 ![Resumen de Yado en el Mac](https://yado.house/img/shots/overview-en.webp)
 
 | Pestaña | Qué puedes hacer |
 | --- | --- |
-| Resumen | Ver la salud de la batería y Comprobar hardware, los vatios de carga en tiempo real, el desglose del almacenamiento, la velocidad del cable y la potencia E-Marker (60W/100W/240W y velocidad del hub), Aplazar actualizaciones, Bloquear al alejarte y Desbloquear con el iPhone, y hacer capturas con marco o grabar la pantalla |
-| Limpiar | Revisar en un solo sitio duplicados, vídeos grandes, fotos borrosas y Varios, como recibos y aparcamientos, y cada uno se confirma antes de que algo salga del iPhone |
-| Fotos | Explorar por álbum o por lugares, exportar los originales al Mac y quedarte con la mejor de cada grupo de fotos parecidas |
+| Resumen | Ver salud de batería y Comprobar hardware, vatios de carga en tiempo real, almacenamiento, velocidad del cable y E-Marker (60W/100W/240W y velocidad del hub), Aplazar actualizaciones, Bloquear al alejarte (sigue en la barra de menús al cerrar la ventana) y Desbloquear con iPhone; capturas con marco y grabación desde el menú **iPhone** |
+| Limpiar | Revisar duplicados, cachés de apps (apps de más de 1 GB), vídeos grandes y sobrantes, fotos borrosas, capturas antiguas y Varios (recibos, aparcamiento), todo con confirmación |
+| Fotos | Explorar por álbum o mapa de lugares, buscar por escena, objeto o ciudad, ver a pantalla completa con barra autoocultable, exportar originales o JPG (`~/Downloads` por defecto) o añadir fotos desde el Mac |
 | Apps | Encontrar apps sin abrir desde hace semanas, retiradas del App Store o sin actualizar en un año, eliminarlas y ordenar la pantalla de inicio en carpetas |
-| Archivos | Arrastrar archivos entre el iPhone y el Mac |
-| Copias de seguridad | Hacer copias programadas en el Mac o en un disco externo, leer contactos, notas y mensajes uno a uno, y restaurar en el mismo iPhone o en otro |
+| Archivos | Explorar medios y documentos de apps por USB o Wi-Fi, arrastrar archivos en ambos sentidos y usar Enviar al iPhone hacia la carpeta Yado en Archivos del iPhone |
+| Copias de seguridad | Hacer copias programadas en el Mac o en un disco externo, leer contactos, notas y mensajes, exportar chats como HTML o PDF con adjuntos y restaurar en el mismo iPhone o en otro |
 
 ### Empezar
 
 1. Descarga Yado desde el sitio web de arriba, arrástralo a Aplicaciones y ábrelo.
-2. Conecta el iPhone con un cable, desbloquéalo y toca Confiar. Para conectarte después por Wi-Fi, elige Conectar por Wi-Fi en el menú de Yado, la golondrina a la izquierda de la barra de pestañas.
-3. Cada acción que modifica el teléfono funciona dos veces gratis antes de comprar, mientras que mirar, analizar, explorar copias de seguridad y hacerlas siguen siendo gratis. Tras comprar, abre los Ajustes, haz clic en Gestionar junto a Licencia de Yado en la pestaña General, pega la clave del correo de Dodo Payments y haz clic en Activar Yado.
+2. Conecta el iPhone con un cable, desbloquéalo y toca Confiar. Para conectarte después por Wi-Fi, abre **Conexión** en **Resumen** (o el menú **iPhone** de la barra de menús) y activa **Conectar por Wi-Fi**.
+3. Cada acción que modifica el teléfono funciona dos veces gratis antes de comprar, mientras que navegar, analizar, copias locales, Bloquear al alejarte, Desbloquear con iPhone y Mando siguen siendo gratis. Tras comprar, pulsa **Activar en Yado** en la página de compra o pulsa `⇧⌘L` (o Ajustes > General > **Activar Yado**) y pega la clave de Dodo Payments.
 
 [Blog](https://yado.house/es/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [Versiones](https://yado.house/es/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 
@@ -63,7 +63,7 @@ No. Este repositorio contiene documentación y comentarios de la comunidad, y el
 
 ### ¿Cuánto cuesta Yado?
 
-$19 USD una vez para dos Mac, sin suscripción y con actualizaciones gratis. En los 14 días siguientes a la compra, escribe a [hi@yado.house](mailto:hi@yado.house) desde el correo con el que pagaste para recibir un reembolso completo.
+$15.20 USD en oferta de lanzamiento hasta el 30 de diciembre (20 % menos sobre $19), pago único para dos Mac, sin suscripción y con actualizaciones gratis. Reembolso completo durante 14 días escribiendo a [hi@yado.house](mailto:hi@yado.house) desde el correo de pago.
 
 ### ¿Podría Yado eliminar fotos equivocadas?
 
@@ -71,7 +71,7 @@ Una foto borrada va a Eliminado recientemente en el iPhone, donde se puede recup
 
 ### ¿Yado se conecta a internet? ¿Qué envía?
 
-Las fotos, los archivos y las copias nunca salen de tu Mac. Yado solo se conecta para descargar la lista de categorías de apps y la lista de versiones de iOS de Apple, comprobar tu licencia, buscar actualizaciones y, si aceptas tras un fallo, enviar un informe de fallo. Las apps de tu iPhone nunca se envían. Los detalles están en las [notas de privacidad](https://yado.house/es/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme).
+Las fotos, los archivos y las copias nunca salen de tu Mac. Yado solo se conecta para descargar la lista de categorías de apps, la lista de versiones de iOS de Apple, modelos locales opcionales y la lista de perfiles cuando los pides, traducir por coordenadas vía `CLGeocoder` de Apple el nombre de una ciudad en otro alfabeto que falte en la tabla local, comprobar tu licencia y buscar actualizaciones. No hay analítica ni informes de fallos. Las apps de tu iPhone nunca se envían. Los detalles están en las [notas de privacidad](https://yado.house/es/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme).
 
 ### ¿Dónde está mi clave de licencia y cómo la llevo a un Mac nuevo?
 
@@ -79,4 +79,4 @@ Dodo Payments envía la clave al correo que escribiste al pagar; busca Dodo en t
 
 ### ¿Cuál es el sitio web oficial?
 
-**yado.house** es el único sitio web de Yado. «Yado: Claude Code & Codex» en el App Store es una app sin relación de otro desarrollador.
+**yado.house** es el único sitio web de Yado, y su app oficial en el App Store se llama **Yado: iPhone Companion for Mac**. «Yado: Claude Code & Codex» es una app sin relación de otro desarrollador.

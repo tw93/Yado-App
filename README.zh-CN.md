@@ -12,24 +12,24 @@ Yado 是付费 App，每一份购买都用在后续的开发和更新上，这�
 | --- | --- | --- |
 | macOS 14 或更新版本，Apple 芯片和 Intel 都可以，手机需要 iPhone | [yado.house](https://yado.house/zh/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [帮助](https://yado.house/zh/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
 
-Yado 由 [Tw93](https://github.com/tw93) 开发和维护，用数据线连，配对过之后在同一个 Wi-Fi 下也能连，不用越狱，也不用登录 Apple 账户。Mac 端核心功能无需在手机上装 App；搭配免费的 [**Yado for iPhone**](https://apps.apple.com/app/id6835864021) 伴侣 App，还能开启离开时锁定 Mac、用 iPhone 解锁、演示遥控，以及图库内照片清理。
+Yado 由 [Tw93](https://github.com/tw93) 开发和维护，用数据线连，配对过之后在同一个 Wi-Fi 下也能连，不用越狱，也不用登录 Apple 账户。Mac 端核心功能无需在手机上装 App；搭配免费的 [**Yado: iPhone Companion for Mac**](https://apps.apple.com/app/id6835864021) 伴侣 App，还能开启离开时锁定 Mac、用 iPhone 解锁、演示遥控（含 iOS 控制中心按钮和 Siri / 聚焦搜索快捷指令）、传到 iPhone，以及图库内照片清理。
 
 ![Yado 在 Mac 上的概览页](https://yado.house/img/shots/overview-zh.webp)
 
 | 页面 | 能做什么 |
 | --- | --- |
-| 概览 | 电池健康与硬件检测、实时充电瓦数、空间占用分布、数据线速率与 E-Marker 功率（60W/100W/240W 及扩展坞速率）、暂缓系统更新、离开时锁定 Mac 与用 iPhone 解锁，以及带手机外框的截取屏幕与录制屏幕 |
-| 清理 | 重复照片、大视频、拍糊的照片和收据、停车位这类杂图放在一起看，每一项确认后才从手机上删 |
-| 照片 | 按相簿或去过的地方浏览，原图导出到 Mac，相似照片每组留最好的一张 |
+| 概览 | 电池健康与硬件检测、实时充电瓦数、空间占用分布、数据线速率与 E-Marker 功率（60W/100W/240W 及扩展坞速率）、暂缓系统更新、离开时锁定 Mac（关窗后常驻菜单栏燕子图标）与用 iPhone 解锁；带外框截屏与录屏在菜单栏 **iPhone** 菜单或燕子图标里 |
+| 清理 | 重复照片、App 缓存（微信等超过 1 GB 的 App）、大视频、杂视频、拍糊的照片、旧截屏以及收据、停车位这类杂图放在一起看，每一项确认后才从手机上删 |
+| 照片 | 按相簿或地点地图浏览、按场景/物体/城市搜索、全屏自动隐藏工具栏沉浸预览、原图或 JPG 导出（默认 `~/Downloads`）与从 Mac 添加照片，相似照片每组留最好的一张 |
 | App | 找出几周没打开、商店已下架、一年没更新的 App，勾上就能卸载，主屏幕按分类收进文件夹 |
-| 文件 | 手机和 Mac 之间拖着传文件 |
-| 备份 | 定时备份到 Mac 或外置硬盘，联系人、备忘录和信息都能逐条翻看，可以恢复到这台或另一台 iPhone |
+| 文件 | 通过 USB 或 Wi-Fi 浏览媒体与 App 文档、双向拖拽传文件，并支持「传到 iPhone」直送 iPhone 文件 App 的 Yado 目录 |
+| 备份 | 定时备份到 Mac 或外接硬盘，逐条翻看联系人、备忘录和信息，支持带附件导出 HTML / PDF 聊天记录，并可恢复到这台或另一台 iPhone |
 
 ### 开始使用
 
 1. 从上面的官网下载 Yado，拖进「应用程序」后打开。
-2. 用数据线连上 iPhone，解锁后在手机上点「信任」，之后想用 Wi-Fi 连，在 Yado 标志菜单（标签栏最左边那只燕子）里选「无线连接」。
-3. 每个会改动手机的操作在购买前都能免费用两次，查看、扫描、浏览备份和做备份一直免费，买好后打开设置，在「通用」里点「Yado 授权」旁边的「管理授权」，粘贴 Dodo Payments 邮件里的授权码，再点「激活 Yado」。
+2. 用数据线连上 iPhone，解锁后在手机上点「信任」，之后想用 Wi-Fi 连，在**概览**点开**连接方式**（或菜单栏 **iPhone** 菜单）开启**无线连接**。
+3. 每个会改动手机的操作在购买前都能免费用两次，查看、扫描、本地备份、离开时锁定 Mac、用 iPhone 解锁和演示遥控一直免费；买好后可在付款结果页一键点「在 Yado 里激活」，或按 `⇧⌘L`（或在设置 > 通用点「激活 Yado」）粘贴 Dodo Payments 邮件里的授权码。
 
 [博客文章](https://yado.house/zh/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [更新日志](https://yado.house/zh/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
 
@@ -63,7 +63,7 @@ Issue 和讨论都是公开的，购买、激活和退款的问题发邮件到 [
 
 ### Yado 多少钱？
 
-$19 美元买断，支持 2 台 Mac，没有订阅，之后的更新都免费，购买 14 天内用付款邮箱写信到 [hi@yado.house](mailto:hi@yado.house) 可以全额退款。
+早鸟 8 折 $15.20 美元（截至 12 月 30 日，原价 $19 买断），支持 2 台 Mac，没有订阅，之后更新都免费；购买 14 天内用付款邮箱写信到 [hi@yado.house](mailto:hi@yado.house) 可以全额退款。
 
 ### 删照片会不会删错？
 
@@ -71,7 +71,7 @@ $19 美元买断，支持 2 台 Mac，没有订阅，之后的更新都免费，
 
 ### 会联网吗，会上传什么？
 
-照片、文件和备份都不离开这台 Mac，联网只用来下载 App 分类表和 iOS 版本列表、核对授权、检查更新，以及崩溃后你同意时发送崩溃报告，手机里装了哪些 App 不会上传，详细说明在[隐私说明](https://yado.house/zh/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)里。
+照片、文件和备份都不离开这台 Mac，联网只用来下载 App 分类表、iOS 版本列表、按需下载可选的本地模型与描述文件清单、当照片地名文字与界面语言不同且离线表未收录时仅凭坐标经 Apple `CLGeocoder` 补全城市名、核对授权和检查更新（无使用统计，也无崩溃报告上传），手机里装了哪些 App 不会上传，详细说明在[隐私说明](https://yado.house/zh/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)里。
 
 ### 授权码在哪，换新 Mac 怎么办？
 
@@ -79,4 +79,4 @@ $19 美元买断，支持 2 台 Mac，没有订阅，之后的更新都免费，
 
 ### 哪个网站是官方的？
 
-**yado.house** 是 Yado 唯一的官网，App Store 上的「Yado: Claude Code & Codex」是另一位开发者的 App，和这里没有关系。
+**yado.house** 是 Yado 唯一的官网，官方配套 iOS App 名称为 **Yado: iPhone Companion for Mac**；App Store 上的「Yado: Claude Code & Codex」是另一位开发者的 App，和这里没有关系。
