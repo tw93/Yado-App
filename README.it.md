@@ -35,6 +35,8 @@ Yado è creato e mantenuto da [Tw93](https://github.com/tw93), e funziona con il
 
 **Strumenti gratuiti nel browser**: [yado.house/it/tools](https://yado.house/it/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) (HEIC in JPG, MOV in MP4, metadati foto e rimozione posizione EXIF, VCF in CSV, calcolatore di spazio iCloud).
 
+**Estensioni Chrome**: [Yado Photo Lens](https://chromewebstore.google.com/detail/yado-photo-lens/ggopopabiabgakhaffjiamjidnkmmidl?hl=it) legge gli EXIF, toglie il GPS, incornicia gli screenshot iPhone e converte HEIC o Live Photo nel pannello laterale, e [Yado Invia su iPhone](https://chromewebstore.google.com/detail/yado-send-to-iphone/pfejcmeaeencnpjhmchammcggiffnjpn?hl=it) invia pagine, testo o reti Wi-Fi all’iPhone con un QR locale.
+
 ### Guide scelte
 
 - [iPhone sul Mac: strumenti Apple e alternative a iTunes](https://yado.house/it/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): cosa fanno Finder, Foto e Acquisizione Immagine, e quando aiuta un’altra app.

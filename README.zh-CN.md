@@ -35,6 +35,8 @@ Yado 由 [Tw93](https://github.com/tw93) 开发和维护，用数据线连，配
 
 **免费浏览器小工具**：[yado.house/zh/tools](https://yado.house/zh/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)（HEIC 转 JPG、MOV 转 MP4、照片元数据与 EXIF 定位清除、VCF 转 CSV、iCloud 空间计算器）。
 
+**Chrome 扩展**：[Yado 照片透视镜](https://chromewebstore.google.com/detail/yado-photo-lens/ggopopabiabgakhaffjiamjidnkmmidl?hl=zh-CN) 在侧边栏里查看照片 EXIF、去掉 GPS 定位、给 iPhone 截屏套外框，转换 HEIC 和实况照片，[Yado 传到 iPhone](https://chromewebstore.google.com/detail/yado-send-to-iphone/pfejcmeaeencnpjhmchammcggiffnjpn?hl=zh-CN) 把网页、文字或 Wi-Fi 生成本地二维码，iPhone 相机一扫就打开。
+
 ### 推荐阅读
 
 - [在 Mac 上管理 iPhone，系统工具和爱思助手怎么选](https://yado.house/zh/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
